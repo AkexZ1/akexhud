@@ -582,6 +582,8 @@
 		"ItemFont"				"Default"
 		"ItemFontPulsing"		"Default"
 
+		"MenuItemColor" "170 110 170 255"
+		"MenuBoxColor"  "0 0 0 185"
 	}
 	
 	HudSpellMenu
