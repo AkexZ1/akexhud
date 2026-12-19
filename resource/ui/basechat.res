@@ -7,14 +7,10 @@
 		"visible" 		"1"
 		"enabled" 		"1"
 		"xpos" 			"2" // TLC
-		"xpos_minmode" 	"80" // TLC
 		"ypos" 			"210" // TLC
-		"ypos_minmode" 	"r114" // TLC
 		"zpos" 			"9"
 		"wide"			"300"
-		"wide_minmode"	"268"
 		"tall" 			"130"
-		"tall_minmode" 	"114"
 		"PaintBackgroundType" "0"
 		"paintbackground"	"0"
 		"paintborder"		"0"
@@ -31,7 +27,6 @@
 		"xpos" 					"5"
 		"ypos" 					"395"
 		"wide"					"290"
-		"wide_minmode" 			"258"
 		"tall" 					"2"
 		"PaintBackgroundType" 	"0"
 	}
@@ -66,7 +61,6 @@
 		"xpos" 			"0"
 		"ypos" 			"0"
 		"wide"			"300"
-		"wide_minmode" 	"268"
 		"tall" 			"75"
 		"wrap" 			"1"
 		"autoResize" 	"1"
