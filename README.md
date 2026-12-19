@@ -10,15 +10,13 @@ This hud needs 2 Fonts to be installed on your system to properly work
   
   [MingLiU-ExtB (Whole UI)](https://files.catbox.moe/is6y9d.ttf)
 
-## Do not use minimal HUD, it breaks some things!
+## Do not use minmode, it breaks some things!
 
 # AKEX HUD
 
  A weird and purple maidcore HUD that I made for me, but I decided to make it public.
 
  This HUD is a forked and heavily edited version of ToonHUD; I liked the base, but I didn't like the actual basic HUD.
- 
- (Is still in BETA)
 
   ![Main](Screenshots/Main_Menu.jpg)
 
