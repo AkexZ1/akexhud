@@ -93,6 +93,15 @@ Install them with this [Casual Preloader](https://gamebanana.com/tools/19049)
   <img src="https://files.catbox.moe/lr1mvl.png">
 </p>
 
+   ## HUD Settings
+   New button has been added to edit the settings of the HUD
+  ![Button](Screenshots/Button.png)
+
+  This new button adds edits to the UI
+  ![Button_Settings](Screenshots/Button_Settings.png)
+
+  ![Guide](Screenshots/Guide.png)
+
    ## HUD Screenshots
 
   ![Match](Screenshots/Match_Making.jpg)
