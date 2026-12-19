@@ -1,11 +1,6 @@
-// Spy: Spy-Cicle
+#base "../../../../cfg/akexhud_bars_huditemeffectmeter_spyknife.txt"
+#base "huditemeffectmeter_spyknife_akexbase.res"
 
-#base "HudItemEffectMeter.res"
-"Resource/UI/HudItemEffectMeter_SpyKnife.res"
+"Akex/huditemeffectmeter_spyknife"
 {
-	HudItemEffectMeter
-	{
-		"fieldName"			"HudItemEffectMeter"
-		"ypos"				"r220"
-	}
 }

@@ -1,11 +1,6 @@
-// Soldier: Cow Mangler 5000
+#base "../../../../cfg/akexhud_bars_huditemeffectmeter_particlecannon.txt"
+#base "huditemeffectmeter_particlecannon_akexbase.res"
 
-#base "HudItemEffectMeter.res"
-"Resource/UI/HudItemEffectMeter_ParticleCannon.res"
+"Akex/huditemeffectmeter_particlecannon"
 {
-	HudItemEffectMeter
-	{
-		"fieldName"			"HudItemEffectMeter"
-		"ypos"				"r220"
-	}
 }

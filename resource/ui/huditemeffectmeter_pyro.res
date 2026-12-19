@@ -1,11 +1,6 @@
-// Pyro: The Phlogistinator
+#base "../../../../cfg/akexhud_bars_huditemeffectmeter_pyro.txt"
+#base "huditemeffectmeter_pyro_akexbase.res"
 
-#base "HudItemEffectMeter.res"
-"Resource/UI/HudItemEffectMeter_Pyro.res"
+"Akex/huditemeffectmeter_pyro"
 {
-	HudItemEffectMeter
-	{
-		"fieldName"			"HudItemEffectMeter"
-		"ypos"				"r220"
-	}
 }

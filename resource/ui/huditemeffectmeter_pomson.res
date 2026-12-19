@@ -1,12 +1,6 @@
-// Engineer: The Pomson 6000
+#base "../../../../cfg/akexhud_bars_huditemeffectmeter_pomson.txt"
+#base "huditemeffectmeter_pomson_akexbase.res"
 
-#base "HudItemEffectMeter.res"
-
-"Resource/UI/huditemeffectmeter_pomson.res"
+"Akex/huditemeffectmeter_pomson"
 {
-	HudItemEffectMeter
-	{
-		"fieldName"			"HudItemEffectMeter"
-		"ypos"				"r210"
-	}
 }

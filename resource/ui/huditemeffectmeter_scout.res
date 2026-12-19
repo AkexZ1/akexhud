@@ -1,12 +1,6 @@
-// Scout: Bonk! Atomic Punch, Mad Milk
-// Medic: Projectile Shield (MvM)
+#base "../../../../cfg/akexhud_bars_huditemeffectmeter_scout.txt"
+#base "huditemeffectmeter_scout_akexbase.res"
 
-#base "HudItemEffectMeter.res"
-"Resource/UI/HudItemEffectMeter_Scout.res"
+"Akex/huditemeffectmeter_scout"
 {
-	HudItemEffectMeter
-	{
-		"fieldName"			"HudItemEffectMeter"
-		"ypos"				"r210"
-	}
 }

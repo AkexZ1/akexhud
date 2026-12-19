@@ -1,11 +1,6 @@
-// Sniper: The Hitman's Heatmaker
+#base "../../../../cfg/akexhud_bars_huditemeffectmeter_sniperfocus.txt"
+#base "huditemeffectmeter_sniperfocus_akexbase.res"
 
-#base "HudItemEffectMeter.res"
-"Resource/UI/HudItemEffectMeter_SniperFocus.res"
+"Akex/huditemeffectmeter_sniperfocus"
 {
-	HudItemEffectMeter
-	{
-		"fieldName"			"HudItemEffectMeter"
-		"ypos"				"r220"
-	}
 }

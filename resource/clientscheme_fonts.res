@@ -5,6 +5,66 @@ Scheme
 	Fonts
 	{
 	
+		"G_FontHealthMin"
+		{
+			"1"
+			{
+				"name"			"MingLiU-ExtB"
+				"tall"			"34"
+				"weight"		"0"
+				"additive"		"0"
+				"antialias"		"1"
+			}
+		}
+		
+		"G_FontAmmoMin"
+		{
+			"1"
+			{
+				"name"			"MingLiU-ExtB"
+				"tall"			"34"
+				"weight"		"0"
+				"additive"		"0"
+				"antialias"		"1"
+			}
+		}
+		
+		"G_FontMediumMin"
+		{
+			"1"
+			{
+				"name"			"MingLiU-ExtB"
+				"tall"			"21"
+				"weight"		"0"
+				"additive"		"0"
+				"antialias"		"1"
+			}
+		}
+		
+		"G_FontSmallMin"
+		{
+			"1"
+			{
+				"name"			"MingLiU-ExtB"
+				"tall"			"13"
+				"weight"		"0"
+				"additive"		"0"
+				"antialias"		"1"
+			}
+		}
+		
+		"G_HeadsIconMin"
+		{
+			"1"
+			{
+				"name"			"ToonHUD Icons"
+				"tall"			"10"
+				"weight"		"0"
+				"additive"		"0"
+				"antialias"		"1"
+			}
+		}
+		
 		"G_MenuArrowBig"
 		{
 			"1"

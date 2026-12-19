@@ -1,11 +1,6 @@
-// Scout: The Soda Popper, Baby Face's Blaster
+#base "../../../../cfg/akexhud_bars_huditemeffectmeter_sodapopper.txt"
+#base "huditemeffectmeter_sodapopper_akexbase.res"
 
-#base "HudItemEffectMeter.res"
-"Resource/UI/HudItemEffectMeter_SodaPopper.res"
+"Akex/huditemeffectmeter_sodapopper"
 {
-	HudItemEffectMeter
-	{
-		"fieldName"			"HudItemEffectMeter"
-		"ypos"				"r220"
-	}
 }

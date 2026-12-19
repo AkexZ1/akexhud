@@ -1,11 +1,6 @@
-// Scout: The Flying Guillotine
+#base "../../../../cfg/akexhud_bars_huditemeffectmeter_cleaver.txt"
+#base "huditemeffectmeter_cleaver_akexbase.res"
 
-#base "HudItemEffectMeter.res"
-"Resource/UI/HudItemEffectMeter_Cleaver.res"
+"Akex/huditemeffectmeter_cleaver"
 {
-	HudItemEffectMeter
-	{
-		"fieldName"			"HudItemEffectMeter"
-		"ypos"				"r210"
-	}
 }

@@ -88,9 +88,9 @@
 	"AkexHUDVersion"
 	{
 		"label"		""
-		"command"	" "
+		"command"	"engine sv_cheats 1;sv_allow_wait_command 1; wait 100; cl_mainmenu_safemode 1; hideconsole"
 		"subimage"	"replay/thumbnails/glyphs/glyph_akexhud"
-		"tooltip"	"AkexHUD v.Beta"
+		"tooltip"	"AkexHUD Settings"
 	}
 
 }
