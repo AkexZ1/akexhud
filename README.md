@@ -100,9 +100,9 @@ Install them with this [Casual Preloader](https://gamebanana.com/tools/19049)
 
   This new button adds edits to the UI
   
-  ![Button_Settings](Screenshots/Button_Settings.png)
+  <img src="Screenshots/Button_Settings.png" width="240">
 
-  ![Guide](Screenshots/Guide.png)
+  <img src="Screenshots/Guide.png" width="560">
 
    ## HUD Screenshots
 
