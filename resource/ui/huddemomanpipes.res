@@ -19,14 +19,10 @@
 		"ControlName"			"CExLabel"
 		"fieldName"				"ChargeLabel"
 		"xpos"					"-9999"	// 2_ CDCM
-		"xpos_minmode"			"-9999"	// 3_ CDCM
 		"ypos"					"c+15"	// 3 CDCM
-		"ypos_minmode"			"c+15"	// 4 CDCM
 		"zpos"					"10"
 		"wide"					"30"	// 5 CDCM
-		"wide_minmode"			"30"	// 6 CDCM
 		"tall"					"4"		// 7 CDCM	
-		"tall_minmode"			"4"		// 8 CDCM
 		"autoResize"			"1"
 		"pinCorner"				"2"
 		"visible"				"1"
@@ -47,14 +43,10 @@
 		"fieldName"				"ChargeMeter"
 		"font"					"Default"
 		"xpos"					"c-15"	// 1 CDCM
-		"xpos_minmode"			"c-15"	// 2 CDCM
 		"ypos"					"c+32"	// 3 CDCM
-		"ypos_minmode"			"c+15"	// 4 CDCM
 		"zpos"					"2"
 		"wide"					"30"	// 5 CDCM
-		"wide_minmode"			"30"	// 6 CDCM
 		"tall"					"4"		// 7 CDCM		
-		"tall_minmode"			"4"		// 8 CDCM		
 		"autoResize"			"0"
 		"pinCorner"				"0"
 		"visible"				"1"
@@ -85,11 +77,8 @@
 			"fieldName"		"PipeIcon"
 			"xpos"			"4"
 			"ypos"			"4"
-			"ypos_minmode"	"4"
 			"wide"			"0"
-			"wide_minmode"	"0"
 			"tall"			"0"
-			"tall_minmode"	"0"
 			"zpos"			"1"
 			"visible"		"0"
 			"enabled"		"0"
@@ -203,11 +192,8 @@
 			"fieldName"		"PipeIcon"
 			"xpos"			"26"
 			"ypos"			"16"
-			"ypos_minmode"	"12"
 			"wide"			"20"
-			"wide_minmode"	"14"
 			"tall"			"20"
-			"tall_minmode"	"14"
 			"visible"		"0"
 			"enabled"		"0"
 			"image"			"../hud/ico_stickybomb_red_faded"
@@ -221,9 +207,7 @@
 			"ControlName"	"CExLabel"
 			"fieldName"		"NumPipesLabel"
 			"xpos"			"50"
-			"xpos_minmode"	"42"
 			"ypos"			"18"
-			"ypos_minmode"	"12"
 			"zpos"			"2"
 			"wide"			"35"
 			"tall"			"20"
@@ -238,7 +222,6 @@
 			"dulltext"		"1"
 			"brighttext"	"0"
 			"font"			"G_FontMedium"
-			"font_minmode"	"G_FontMedium"
 			"font_lodef"	"G_FontMedium"
 		}
 		"NumPipesLabelDropshadow"
@@ -246,9 +229,7 @@
 			"ControlName"	"CExLabel"
 			"fieldName"		"NumPipesLabelDropshadow"
 			"xpos"			"51"
-			"xpos_minmode"	"43"
 			"ypos"			"19"
-			"ypos_minmode"	"13"
 			"zpos"			"2"
 			"wide"			"35"
 			"tall"			"20"
@@ -263,7 +244,6 @@
 			"dulltext"		"1"
 			"brighttext"	"0"
 			"font"			"G_FontMedium"
-			"font_minmode"	"G_FontMedium"
 			"font_lodef"	"G_FontMedium"
 			"fgcolor"		"black"
 		}			

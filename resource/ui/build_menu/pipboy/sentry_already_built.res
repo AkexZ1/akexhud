@@ -11,7 +11,6 @@
 	"BuildingIcon"	
 	{
 		"ypos"			"22"
-		"ypos_minmode"	"18"
 		"icon"			"obj_status_sentrygun_1"
 	}
 	

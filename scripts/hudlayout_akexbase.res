@@ -34,8 +34,6 @@
 			"fieldName" "maid"
 			"visible" "1"
 			"enabled" "1"
-			"visible_minmode" "1"
-			"enabled_minmode" "1"
 			"xpos" "190"
 			"ypos" "c82"
 			"zpos" "0"
@@ -52,12 +50,9 @@
 		"visible" "1"
 		"enabled" "1"
 		"xpos"	"0"
-		"xpos_minmode"	"0"
 		"ypos"	"0"
-		"ypos_minmode"	"0"
 		"wide"	"f0"
 		"tall"	"480"
-		"tall_minmode"	"480"
 	}
 	
 	HudObjectiveStatus
@@ -82,10 +77,8 @@
 		"tall"	"60"
 		
 		"blue_active_xpos"			"0"
-		"blue_active_xpos_minmode"	"0"
 	
 		"red_active_xpos"			"70"
-		"red_active_xpos_minmode"	"70"
 	}
 	
 	HudItemEffectMeter
@@ -298,7 +291,6 @@
 		"ypos"			"315"
 		"wide"	 	"252"
 		"tall"	 	"28"
-		"tall_minmode"	 	"28"
 		"priority"	"35"
 	}
 	
@@ -597,8 +589,6 @@
 		"zpos"			"2"
 		"xpos"			"c284"
 		"ypos"			"r32"
-		"xpos_minmode"	"c264"
-		"ypos_minmode"	"r132"
 		
 		"TextFont"				"Default"
 		"ItemFont"				"Default"
@@ -612,8 +602,6 @@
 		"enabled"	"1"
 		"xpos"		"c+100"
 		"ypos"		"r150"
-		"xpos_minmode"		"c+80"
-		"ypos_minmode"		"c+130"
 		"wide"		"180"
 		"tall"		"60"
 
@@ -749,7 +737,6 @@
 		"enabled" "1"
 		"xpos" "r160"
 		"ypos" "-50"
-		"ypos_minmode" "10"
 		"wide" "160"
 		"tall" "400"
 
@@ -873,7 +860,6 @@
 		"enabled"				"1"
 		"xpos"					"c-99"
 		"ypos"					"r149"
-		"ypos_minmode"			"r149"
 		"wide"					"198"
 		"tall"					"149"
 		"zpos"					"3000"
@@ -887,7 +873,6 @@
 		"enabled"				"1"
 		"xpos"					"c-140"
 		"ypos"					"r149"
-		"ypos_minmode"			"r149"
 		"wide"					"280"
 		"tall"					"149"
 		"zpos"					"3000"
@@ -1228,11 +1213,8 @@
 		"ControlName"			"EditablePanel"
 		"fieldName"				"HudAchievementTracker"
 		"xpos"					"5"		// 3 TLC
-		"xpos_minmode"			"5"		// 4 TLC
 		"NormalY"				"10"	// 5 TLC
 		"EngineerY"				"170"	// 6 TLC
-		"NormalY_minmode"		"10"	// 7 TLC
-		"EngineerY_minmode"		"170"	// 8 TLC
 		"zpos"					"2"
 		"wide"					"200"
 		"tall"					"280"
@@ -1405,10 +1387,6 @@
 		"ypos"					"c-12"
 		"wide"					"243"
 		"tall"					"170"
-		"xpos_minmode"			"c-240"
-		"ypos_minmode"			"r105"
-		"wide_minmode"			"463"
-		"tall_minmode"			"99"
 		"PaintBackgroundType"	"0"
 	}
 	

@@ -6,7 +6,6 @@
 		"fieldName"			"WaveStatusPanel"
 		"xpos"				"c-300"
 		"ypos"				"-10"
-		"ypos_minmode"		"0"
 		"zpos"				"0"
 		"wide"				"600"
 		"tall"				"67"

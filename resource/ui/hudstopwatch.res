@@ -9,7 +9,6 @@
 		"zpos"			"-1"
 		"wide"			"130"
 		"tall"			"21"
-		"tall_minmode"	"15"
 		"autoResize"	"0"
 		"pinCorner"		"0"
 		"visible"		"1"
@@ -25,7 +24,6 @@
 			"ypos"			"32"
 			"wide"			"76"
 			"tall"			"12"
-			"tall_minmode"	"12"
 			"paintborder"	"0"
 		}
 	}
@@ -36,12 +34,9 @@
 		"fieldName"		"StopWatchImageCaptureTime"
 		"xpos"			"5"
 		"ypos"			"3"
-		"ypos_minmode"	"1"
 		"zpos"			"10"
 		"wide"			"15"
 		"tall"			"15"
-		"wide_minmode"	"12"
-		"tall_minmode"	"12"
 		"visible"		"1"
 		"enabled"		"1"
 		"image"			"../hud/ico_time_10"
@@ -62,7 +57,6 @@
 		"zpos"				"1"
 		"wide"				"60"
 		"tall"				"21"
-		"tall_minmode"		"15"
 		"visible"			"0"
 		"enabled"			"1"
 		"paintbackground"	"1"
@@ -74,7 +68,6 @@
 			"ypos"				"32"
 			"wide"				"26"
 			"tall"				"12"
-			"tall_minmode"		"12"
 			"bgcolor_override"	"0 0 0 0"
 		}
 
@@ -83,17 +76,12 @@
 			"ControlName"	"CExLabel"
 			"fieldName"		"TimePanelValue"
 			"font"			"G_FontSmall"
-			"font_minmode"	"G_FontSmall"
 			"fgcolor"		"G_White"
 			"xpos"			"25"
-			"xpos_minmode"	"22"
 			"ypos"			"0"
-			"ypos_minmode"	"0"
 			"zpos"			"3"
 			"wide"			"45"
-			"wide_minmode"	"45"
 			"tall"			"21"
-			"tall_minmode"	"15"
 			"visible"		"1"
 			"enabled"		"1"
 			"textAlignment"	"west"
@@ -102,13 +90,10 @@
 			if_comp
 			{
 				"font"			"DefaultVerySmall"
-				"font_minmode"	"DefaultVerySmall"
 				"textAlignment"	"center"
 				"xpos"			"0"
-				"xpos_minmode"	"0"
 				"wide"			"26"
 				"tall"			"12"
-				"tall_minmode"	"12"
 			}
 		}	
 	}
@@ -125,7 +110,6 @@
 		"zpos"			"4"
 		"wide"			"77"
 		"tall"			"21"
-		"tall_minmode"	"15"
 		"autoResize"	"0"
 		"pinCorner"		"0"
 		"visible"		"0"
@@ -140,7 +124,6 @@
 			"ypos"			"32"
 			"wide"			"10"
 			"tall"			"12"
-			"tall_minmode"	"12"
 		}
 	}
 	"StopWatchPointsLabel"
@@ -155,7 +138,6 @@
 		"zpos"			"4"
 		"wide"			"95"
 		"tall"			"21"
-		"tall_minmode"	"15"
 		"autoResize"	"0"
 		"pinCorner"		"0"
 		"visible"		"1"
@@ -170,7 +152,6 @@
 			"ypos"			"32"
 			"wide"			"25"
 			"tall"			"12"
-			"tall_minmode"	"12"
 		}
 	}
 
@@ -186,7 +167,6 @@
 		"zpos"			"4"
 		"wide"			"130"
 		"tall"			"21"
-		"tall_minmode"	"15"
 		"autoResize"	"0"
 		"pinCorner"		"0"
 		"visible"		"0"
@@ -201,7 +181,6 @@
 			"ypos"			"32"
 			"wide"			"76"
 			"tall"			"12"
-			"tall_minmode"	"12"
 			"textAlignment"	"center"
 			"wrap"			"0"
 			"bgcolor_override"	"200 0 0 0"
@@ -214,7 +193,6 @@
 		"fieldName"		"HudStopWatchDescriptionBG"
 		"xpos"			"0"
 		"ypos"			"21"
-		"ypos_minmode"	"15"
 		"zpos"			"-1"
 		"wide"			"130"
 		"tall"			"10"
@@ -245,7 +223,6 @@
 		"textAlignment"	"center"
 		"xpos"			"0"
 		"ypos"			"21"
-		"ypos_minmode"	"15"
 		"zpos"			"4"
 		"wide"			"130"
 		"tall"			"10"

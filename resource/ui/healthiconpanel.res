@@ -5,9 +5,7 @@
 		"ControlName"	"EditablePanel"
 		"fieldName"		"SpectatorGUIHealth"
 		"xpos"			"17"
-		"xpos_minmode"	"0" // 1 CTHB
 		"ypos"			"30" // 2 CTHB
-		"ypos_minmode"	"0"
 		"wide"			"23" // 3 CTHB
 		"tall"			"23" // 3 CTHB
 		"visible"		"1"

@@ -95,8 +95,6 @@
 		"fieldName"		"HudPlayerHealth"
 		"xpos"			"0"
 		"ypos"			"0"
-		"xpos_minmode"	"0"
-		"ypos_minmode"	"0"
 		"zpos"			"2"
 		"wide"			"f0"
 		"tall"			"480"

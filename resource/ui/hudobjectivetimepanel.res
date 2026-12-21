@@ -73,7 +73,6 @@
 		"wide"				"20"
 		"tall"				"20"
 		"visible"			"0"
-		"visible_minmode"	"0"
 		"enabled"			"0"
 		"scaleImage"		"1"
 		"image"				"../hud/objectives_timepanel_progressbar"
@@ -104,7 +103,6 @@
 		"brighttext"	"0"
 		"wrap"			"0"
 		"font"			"DefaultVerySmall"
-		"font_minmode"	"DefaultVerySmall"
 		"textinsety"	"-1"
 		"fgcolor_override"	"G_GhostWhite"
 		
@@ -154,7 +152,6 @@
 		"brighttext"	"0"
 		"wrap"			"0"
 		"font"			"DefaultVerySmall"
-		"font_minmode"	"DefaultVerySmall"
 		"textinsety"	"-1"
 		"fgcolor_override"	"G_GhostWhite"
 		
@@ -204,7 +201,6 @@
 		"brighttext"	"0"
 		"wrap"			"0"
 		"font"			"DefaultVerySmall"
-		"font_minmode"	"DefaultVerySmall"
 		"textinsety"	"-1"
 		"fgcolor_override"	"G_GhostWhite"
 		
@@ -254,7 +250,6 @@
 		"brighttext"	"0"
 		"wrap"			"0"
 		"font"			"DefaultVerySmall"
-		"font_minmode"	"DefaultVerySmall"
 		"textinsety"	"-1"
 		"fgcolor_override"	"G_GhostWhite"
 		
@@ -305,7 +300,6 @@
 		"brighttext"	"0"
 		"wrap"			"0"
 		"font"			"DefaultVerySmall"
-		"font_minmode"	"DefaultVerySmall"
 		"textinsety"	"-1"
 		"fgcolor_override"	"G_GhostWhite"
 		

@@ -262,9 +262,7 @@
 			"ControlName"	"CTFFreezePanelHealth"
 			"fieldName"		"FreezePanelHealth"	
 			"xpos"			"23" // 1 CTHB
-			"xpos_minmode"	"23" // 1 CTHB
 			"ypos"			"103" // 2 CTHB
-			"ypos_minmode"	"103" // 2 CTHB
 			"zpos"			"0"
 			"wide"			"23" // 3 CTHB
 			"tall"			"23" // 3 CTHB

@@ -7,7 +7,6 @@
 		"font"					"Default"
 		"xpos"					"c-18"
 		"ypos"					"r225"
-		"ypos_minmode"			"c+79"
 		"wide"					"35"
 		"tall"					"6"
 		"autoResize"			"0"

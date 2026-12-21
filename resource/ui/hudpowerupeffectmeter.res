@@ -7,7 +7,6 @@
 		"enabled"		"1"
 		"xpos"			"c-60"
 		"ypos"			"r118" // CIM
-		"ypos_minmode"	"r105"
 		"wide"			"140"
 		"tall"			"30"
 		"MeterFG"		"White"
